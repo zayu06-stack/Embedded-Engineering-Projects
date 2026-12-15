@@ -11,7 +11,7 @@ Arduino projects documenting my progression through sensors, control, state mach
 | 1.5 | [Servo Gauge](1.5.Servo_gauge) | Potentiometer drives a servo pointer | Analog input, servo control |
 | 2.2 | [Alarm State Machine](2.2.Startup_sequence) | Idle, armed and alarm states on a button and timer | Enum state machines |
 | 2.3 | [Radar Scanner](2.3_Radar_Scanner) | Servo-swept ultrasonic scan streamed as angle,distance | Ultrasonic ranging, serial data |
-| 2.4 | Radar Lock-on | Work in progress | |
+| 2.4 | [Radar Lock-on](2.4.Radar_lock0n) | Scans, then aims a laser at the nearest object within 30 cm | Target search, servo and laser control |
 | 2.5 | [Bluetooth Rover](2.5.Bluetooth_rover) | Phone-driven 2WD rover with a link-loss failsafe | HC-05, L298N motor driver |
 
 ## Tools
